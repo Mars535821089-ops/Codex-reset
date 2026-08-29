@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.mars.codex-reset-notifier</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/bin/python3</string>
+    <string>/Users/mars/Library/Application Support/CodexResetNotifier/codex_reset_notifier.py</string>
+  </array>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>StartInterval</key>
+  <integer>120</integer>
+  <key>ProcessType</key>
+  <string>Background</string>
+  <key>StandardOutPath</key>
+  <string>/Users/mars/Library/Logs/CodexResetNotifier/stdout.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/mars/Library/Logs/CodexResetNotifier/stderr.log</string>
+</dict>
+</plist>

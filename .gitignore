@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ruff_cache/
+*.log
+state.json
+http-cache.json
+notifier.lock

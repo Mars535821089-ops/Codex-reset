@@ -1,0 +1,25 @@
+{
+  "data": {
+    "latest_reset": {
+      "id": "2093014447833116908",
+      "reset_type": "regular",
+      "announced_at": "2026-08-27T16:35:05.000Z",
+      "text": "Never slept better and feeling reseted.",
+      "source": {
+        "type": "x_post",
+        "author": "thsottiaux",
+        "url": "https://x.com/thsottiaux/status/2093014447833116908"
+      }
+    },
+    "active_watch": {
+      "level": "strong",
+      "reset_chance_percent": 70
+    },
+    "stats": {
+      "total": 47
+    }
+  },
+  "meta": {
+    "api_version": "v1"
+  }
+}
